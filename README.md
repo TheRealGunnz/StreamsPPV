@@ -1,3 +1,5 @@
+# This project is deprecated and no longer maintained. If you use this, expect to troubleshoot security bypass issues against the PPV sources.
+
 # StreamsPPV Stremio Addon
 
 A Stremio addon that provides streaming content for Movies, Series, and Channels.
